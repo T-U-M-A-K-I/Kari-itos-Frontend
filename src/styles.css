@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "primeicons/primeicons.css";
+
+@theme {
+    --color-loto-50: #fff5f9;
+    --color-loto-100: #faeaf1;
+    --color-loto-200: #f2d3e1;
+    --color-loto-300: #e8b3cb;
+    --color-loto-400: #d98bae;
+    --color-loto-500: #c46b92;
+    --color-loto-600: #a65378;
+    --color-loto-700: #803d5b;
+    --color-loto-800: #5c2c43;
+    --color-loto-900: #381b29;
+    --color-loto-950: #200e18;
+}
