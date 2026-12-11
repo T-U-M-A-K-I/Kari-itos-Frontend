@@ -1,59 +1,100 @@
-# Frontend
+# Kari-itos Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.32.
+Frontend de **Kari-itos Store**, desarrollado con Angular 21.
 
-## Development server
+Este proyecto contiene la interfaz web del sistema de gestión de la tienda.
 
-To start a local development server, run:
+## Tecnologías
+
+- Angular 21.2.32
+- TypeScript
+- Node.js
+- npm
+
+## Requisitos previos
+
+- Node.js instalado.
+- npm instalado.
+- Angular CLI 21.
+
+## Instalación
+
+Clonar el repositorio:
+
+```bash
+git clone https://github.com/T-U-M-A-K-I/Kari-itos-Frontend.git
+```
+
+Ingresar al proyecto e instalar las dependencias:
+
+```bash
+cd Kari-itos-Frontend
+npm install
+```
+
+## Servidor de desarrollo
+
+Ejecutar:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Abrir el navegador en:
 
-## Code scaffolding
+```text
+http://localhost:4200/
+```
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+La aplicación se actualizará automáticamente cuando se modifiquen los archivos fuente.
+
+## Generación de componentes
+
+Para generar un componente:
 
 ```bash
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Para consultar los comandos disponibles:
 
 ```bash
 ng generate --help
 ```
 
-## Building
+## Compilación
 
-To build the project run:
+Para generar la compilación del proyecto:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Los archivos generados se almacenarán en el directorio `dist/`.
 
-## Running unit tests
+## Pruebas unitarias
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Ejecutar las pruebas utilizando Vitest:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Pruebas end-to-end
 
-For end-to-end (e2e) testing, run:
+Si se configura un framework de pruebas e2e:
 
 ```bash
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Recursos adicionales
 
-## Additional Resources
+- [Documentación oficial de Angular](https://angular.dev/)
+- [Angular CLI](https://angular.dev/tools/cli)
+- [TypeScript](https://www.typescriptlang.org/)
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+---
+
+**Kari-itos Store**  
+Frontend | T-U-M-A-K-I
